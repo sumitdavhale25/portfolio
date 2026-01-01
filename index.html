@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sumit Davhale | Student Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #eef2f3;
+            color: #333;
+        }
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+        header {
+            background: #0f2027;
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        section {
+            padding: 60px 0;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #203a43;
+        }
+        .about, .education, .contact {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .skill-box, .project-box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+        .skill-box:hover, .project-box:hover {
+            transform: translateY(-8px);
+        }
+        footer {
+            background: #203a43;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+        }
+        footer p {
+            margin: 5px 0;
+        }
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <img src="WhatsApp Image 2026-01-01 at 6.09.47 PM.jpeg" alt="Profile Photo" style="width:150px;height:150px;border-radius:50%;border:5px solid #fff;margin-bottom:15px;">
+        <h1>Sumit Kishor Davhale</h1>
+        <p>B.Tech IT Student | Web Development & Data Enthusiast</p>
+    </div>
+</header>
+
+<section>
+    <div class="container">
+        <h2>About Me</h2>
+        <div class="about">
+            <p>
+                I am a passionate Information Technology student with a keen interest in web development, data analysis, and programming.
+                I enjoy learning new technologies and applying my knowledge to practical projects. My goal is to build a strong foundation
+                in IT and gain industry exposure.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill-box">C Programming</div>
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            
+            <div class="skill-box">Problem Solving</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project-box">
+                <h3>College Course Registration System</h3>
+                <p>Designed a student registration system using HTML forms and structured layouts.</p>
+            </div>
+            <div class="project-box">
+                <h3>Movie Ticket Booking Portal</h3>
+                <p>Built a responsive movie ticket booking interface using HTML and CSS.</p>
+            </div>
+            <div class="project-box">
+                <h3>Academic Presentations</h3>
+                <p>Created technical presentations on semiconductor basics and electronic components.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Education</h2>
+        <div class="education">
+            <p><strong>B.Tech – Information Technology</strong></p>
+            <p>First Year Engineering Student</p>
+            <p>Pune, Maharashtra</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Contact</h2>
+        <div class="contact">
+            <p><strong>Phone:</strong> 9021302245</p>
+            <p><strong>Email:</strong> skd1234@gmail.com</p>
+            <p><strong>Location:</strong> Pune, Maharashtra</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Sumit Davhale</p>
+    <p>Student Portfolio Website</p>
+</footer>
+
+</body>
+</html>
